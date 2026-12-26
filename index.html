@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1c">
+<meta name="description" content="Discover and download our latest Android application.">
+<title>APP DOWNLOAD | Official Website</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:#080d1c;color:#fff;
+  min-height:100vh;overflow-x:hidden;
+}
+body:before{
+  content:"";position:fixed;inset:0;z-index:-1;
+  background:
+  radial-gradient(circle at 15% 20%,#164c9b55,transparent 35%),
+  radial-gradient(circle at 85% 65%,#7627a855,transparent 35%),
+  linear-gradient(145deg,#080d1c,#101b36);
+}
+header{
+  max-width:1100px;margin:auto;padding:25px 22px;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.logo{font-size:21px;font-weight:800;letter-spacing:2px}
+.logo span{color:#55d6ff}
+.status{
+  border:1px solid #35d6a355;border-radius:30px;
+  padding:8px 13px;color:#66e8b7;font-size:12px;
+}
+main{max-width:950px;margin:35px auto;padding:20px}
+.hero{text-align:center;padding:45px 15px 35px}
+.app-icon{
+  width:105px;height:105px;border-radius:28px;
+  margin:0 auto 25px;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#39c8ff,#7857ff);
+  box-shadow:0 12px 45px #318cff55;
+  font-size:43px;font-weight:900;
+}
+.eyebrow{color:#55d6ff;font-size:12px;letter-spacing:4px;margin-bottom:15px}
+h1{font-size:clamp(34px,7vw,58px);font-weight:850;line-height:1.1}
+h1 span{
+  background:linear-gradient(90deg,#55d6ff,#9b83ff);
+  -webkit-background-clip:text;color:transparent;
+}
+.intro{
+  max-width:600px;margin:20px auto;
+  color:#aab8d4;line-height:1.8;font-size:15px;
+}
+.download{
+  display:inline-block;margin-top:15px;padding:17px 42px;
+  border-radius:12px;text-decoration:none;color:#071323;
+  background:linear-gradient(90deg,#55d6ff,#8d8aff);
+  font-size:16px;font-weight:800;
+  box-shadow:0 10px 35px #48baff35;
+  transition:.2s;
+}
+.download:hover{transform:translateY(-3px);filter:brightness(1.12)}
+.download.disabled{opacity:.45;cursor:not-allowed;filter:none}
+.safe{font-size:12px;color:#8496b7;margin-top:17px}
+.panel{
+  background:#ffffff09;border:1px solid #ffffff18;
+  border-radius:18px;padding:25px;margin:18px 0;
+  backdrop-filter:blur(12px);
+}
+h2{font-size:19px;margin-bottom:18px}
+.info-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+}
+.info{
+  background:#ffffff08;border-radius:12px;padding:17px;
+}
+.info small{display:block;color:#8293b2;margin-bottom:8px}
+.info strong{font-size:15px;word-break:break-word}
+.description{color:#aab8d4;line-height:1.9;font-size:14px}
+.update{
+  border-left:2px solid #55d6ff;padding:3px 0 4px 18px;
+  margin:15px 0;color:#aab8d4;font-size:14px;line-height:1.9;
+}
+.update strong{color:#fff}
+.qr-area{text-align:center}
+#qrcode{
+  display:inline-flex;background:white;padding:12px;
+  border-radius:12px;min-height:160px;min-width:160px;
+  align-items:center;justify-content:center;
+}
+#qrcode img{display:block;max-width:180px}
+.qr-area p{font-size:12px;color:#8fa0bd;margin-top:13px}
+footer{text-align:center;padding:35px 15px;color:#71819e;font-size:12px;line-height:2}
+footer a{color:#55d6ff;text-decoration:none}
+@media(max-width:600px){
+  main{margin:10px auto;padding:12px}
+  .hero{padding-top:35px}
+  .info-grid{grid-template-columns:1fr}
+  .panel{padding:20px}
+  header{padding:20px 16px}
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="logo">APP<span>DOWNLOAD</span></div>
+  <div class="status">● OFFICIAL WEBSITE</div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="app-icon">A</div>
+    <div class="eyebrow">ANDROID APPLICATION</div>
+    <h1>YOUR APP.<br><span>YOUR EXPERIENCE.</span></h1>
+    <p class="intro">
+      Discover a smarter mobile experience.
+      Download the Android application and explore its features.
+    </p>
+    <a class="download disabled" id="downloadBtn" href="#"
+       aria-disabled="true">DOWNLOAD APK ↓</a>
+    <p class="safe" id="downloadStatus">
+      Download link will be available soon.
+    </p>
+  </section>
+
+  <section class="panel">
+    <h2>APPLICATION INFORMATION</h2>
+    <div class="info-grid">
+      <div class="info">
+        <small>VERSION</small>
+        <strong id="version">1.0.0</strong>
+      </div>
+      <div class="info">
+        <small>PLATFORM</small>
+        <strong>Android</strong>
+      </div>
+      <div class="info">
+        <small>FILE TYPE</small>
+        <strong>APK</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>ABOUT THE APP</h2>
+    <p class="description">
+      Welcome to our official application download page.
+      Get the latest version of our Android app and enjoy
+      its features on your mobile device.
+      <br><br>
+      Please review the application permissions and install
+      only if you trust the publisher.
+    </p>
+  </section>
+
+  <section class="panel">
+    <h2>WHAT'S NEW</h2>
+    <div class="update">
+      <strong>Version 1.0.0</strong><br>
+      Initial release.<br>
+      Add your actual update details here.
+    </div>
+  </section>
+
+  <section class="panel qr-area">
+    <h2>SCAN TO VISIT</h2>
+    <div id="qrcode">QR CODE</div>
+    <p>Scan this QR code to open this website.</p>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> APP DOWNLOAD. All rights reserved.</p>
+  <p>Official application distribution page.</p>
+  <p>Please verify the publisher before installing.</p>
+</footer>
+
+<script>
+/*
+  WEBSITE SETTINGS
+  Replace the values below with your actual app information.
+*/
+const APP_CONFIG = {
+  name: "APP DOWNLOAD",
+  version: "1.0.0",
+  downloadUrl: "",
+  qrEnabled: true
+};
+
+document.title = APP_CONFIG.name + " | Official Download";
+document.getElementById("version").textContent = APP_CONFIG.version;
+document.getElementById("year").textContent = new Date().getFullYear();
+
+const btn = document.getElementById("downloadBtn");
+const status = document.getElementById("downloadStatus");
+
+if (APP_CONFIG.downloadUrl.trim() !== "") {
+  btn.href = APP_CONFIG.downloadUrl;
+  btn.classList.remove("disabled");
+  btn.removeAttribute("aria-disabled");
+  btn.setAttribute("download", "");
+  status.textContent = "Official APK download link available.";
+}
+
+if (APP_CONFIG.qrEnabled) {
+  const qr = document.createElement("img");
+  qr.alt = "Website QR code";
+  qr.width = 180;
+  qr.height = 180;
+  qr.src = "https://api.qrserver.com/v1/create-qr-code/?size=180x180&data="
+    + encodeURIComponent(window.location.href);
+  qr.onerror = () => {
+    document.getElementById("qrcode").textContent = "QR unavailable";
+  };
+  document.getElementById("qrcode").replaceChildren(qr);
+}
+</script>
+</body>
+</html>
